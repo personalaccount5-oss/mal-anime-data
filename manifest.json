@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "full_sync_epoch": 1795957025,
-  "daily_sync_epoch": 1796278418,
-  "total_anime_count": 31114,
+  "daily_sync_epoch": 1796393971,
+  "total_anime_count": 31120,
   "full_db_url": "https://raw.githubusercontent.com/personalaccount5-oss/mal-anime-data/main/mal_catalog.db.gz",
-  "full_db_sha256": "f6e2054cfd74c2bb553a9ce985f2ee2d08340a266b590ff723a3c741cd1f1c6f",
-  "full_db_size_bytes": 15326552,
+  "full_db_sha256": "09f627b5001c9dc07feaea3c60c932c4d972553f7eb0bf1ba2776114991d287b",
+  "full_db_size_bytes": 15330413,
   "airing_delta_url": "https://raw.githubusercontent.com/personalaccount5-oss/mal-anime-data/main/airing_delta.json",
-  "airing_delta_count": 941
+  "airing_delta_count": 946
 }
